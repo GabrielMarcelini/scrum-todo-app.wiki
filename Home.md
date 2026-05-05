@@ -23,7 +23,7 @@ Gabriel
 Guilherme e Cauã
 
 ## 🚀 Sprint Atual
-[US]Cadastrar tarefas.
+Framework.
 
 ## 🔗 Links úteis
 - [Repositório GitHub](https://github.com/GabrielMarcelini/scrum-todo-app.git)
