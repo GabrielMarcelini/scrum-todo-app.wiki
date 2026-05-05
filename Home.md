@@ -27,5 +27,5 @@ Guilherme e Cauã
 
 ## 🔗 Links úteis
 - [Repositório GitHub](https://github.com/GabrielMarcelini/scrum-todo-app.git)
-- Project Board
+- Project Board  (https://github.com/users/GabrielMarcelini/projects/1)
 - Issues
