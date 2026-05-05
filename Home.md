@@ -4,9 +4,9 @@
 Desenvolver um sistema simples de controle de tarefas (To-Do App).
 
 ## 🏗️ Estrutura do Sistema
-- Frontend: HTML e CSS.
-- Backend: PHP
-- Armazenamento: MYSQLite
+Linguagem: PHP
+Banco de dados: SQLite via PDO
+Interface: HTML + Tailwind CSS (via CDN)
 
 ## ⚙️ Metodologia
 Scrum
