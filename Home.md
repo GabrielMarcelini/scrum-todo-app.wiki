@@ -1,7 +1,7 @@
 # 📌 Sistema de Gerenciamento de Tarefas
 
 ## 🎯 Objetivo
-Desenvolver um sistema simples de controle de tarefas (To-Do App).
+Desenvolver um sistema de controle de tarefas (To-Do App).
 
 ## 🏗️ Estrutura do Sistema
 Linguagem: PHP
